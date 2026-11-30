@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foto Gabriel | Fotografía y Video para Eventos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 1. BARRA SUPERIOR -->
+  <header class="navbar">
+    <a href="#inicio" class="logo">Foto Gabriel</a>
+    <nav class="menu">
+      <a href="#trabajos">Nuestros Trabajos</a>
+      <a href="#contacto">Contacto y Redes</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- 2. PORTADA PRINCIPAL -->
+    <section class="hero">
+      <p class="subtitulo">Estudio Fotográfico y Video</p>
+      <h1>Foto Gabriel</h1>
+      <p class="descripcion">
+        Capturamos los momentos más importantes de tu familia.
+      </p>
+      <div class="botones-hero">
+        <a href="#trabajos" class="btn-principal">Ver trabajos</a>
+        <a href="#contacto" class="btn-secundario">Enviar WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE TRABAJOS CON PESTAÑAS -->
+    <section id="trabajos" class="seccion-trabajos">
+      <div class="encabezado-trabajos">
+        <div>
+          <h2>Nuestros Trabajos</h2>
+          <p>Selecciona una categoría para ver fotos y clips.</p>
+        </div>
+      </div>
+
+      <!-- Pestañas de categorías -->
+      <div class="pestanas" role="tablist">
+        <button class="pestana activa" data-categoria="todos">Todos</button>
+        <button class="pestana" data-categoria="bodas">Bodas</button>
+        <button class="pestana" data-categoria="xv">XV Años</button>
+        <button class="pestana" data-categoria="bautizos">Bautizos</button>
+        <button class="pestana" data-categoria="presentaciones">Presentaciones</button>
+      </div>
+
+      <!-- Contenedor para las fotos y clips -->
+      <div id="galeria" class="galeria"></div>
+    </section>
+
+    <!-- 4. CONTACTO DIRECTO Y REDES -->
+    <section id="contacto" class="seccion-contacto">
+      <h2>¿Tienes un evento en puerta?</h2>
+      <p>
+        Pide informes o disponibilidad directamente por WhatsApp, o visita nuestras redes sociales.
+      </p>
+
+      <div class="botones-redes">
+        <a
+          href="https://wa.me/5215500000000?text=Hola%20Foto%20Gabriel,%20me%20gustar%C3%ADa%20pedir%20informes%20para%20un%20evento"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-whatsapp"
+        >
+          Enviar mensaje por WhatsApp
+        </a>
+
+        <a
+          href="https://www.facebook.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-facebook"
+        >
+          Ver página en Facebook
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. PIE DE PÁGINA -->
+  <footer>
+    <p>© 2026 Foto Gabriel</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
