@@ -4,30 +4,58 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Foto Gabriel | Fotografía y Video para Eventos</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
 
+  <!-- PANTALLA DE ENTRADA (SPLASH) -->
+  <div id="pantalla-entrada" class="pantalla-entrada" aria-hidden="true">
+    <div class="contenido-entrada">
+      <p class="subtitulo-entrada">Fotografía y Video</p>
+      <span class="titulo-entrada">Foto Gabriel</span>
+      <span class="sello-entrada">Coyotepec · Estudio</span>
+    </div>
+  </div>
+
   <!-- 1. BARRA SUPERIOR -->
   <header class="navbar">
-    <a href="#inicio" class="logo">Foto Gabriel</a>
+    <a href="#inicio" class="marca-header">
+      <span class="logo">Foto Gabriel</span>
+      <span class="firma-estudio">Fotografía y Video</span>
+    </a>
     <nav class="menu">
-      <a href="#trabajos">Nuestros Trabajos</a>
-      <a href="#contacto">Contacto y Ubicación</a>
+      <a href="#trabajos">Portafolio</a>
+      <a href="#contacto">Informes</a>
+      <a href="#ubicaciones">Encuéntranos</a>
     </nav>
   </header>
 
   <main id="inicio">
     <!-- 2. PORTADA PRINCIPAL -->
     <section class="hero">
-      <p class="subtitulo">Fotografía y Video</p>
-      <h1>Foto Gabriel</h1>
-      <p class="descripcion">
-        Capturamos los momentos más importantes de tu evento.
-      </p>
-      <div class="botones-hero">
-        <a href="#trabajos" class="btn-principal">Ver trabajos</a>
-        <a href="#contacto" class="btn-secundario">Enviar WhatsApp</a>
+      <div class="hero-contenido">
+        <p class="subtitulo">Coyotepec, Estado de México</p>
+        <h1>Foto Gabriel</h1>
+        <p class="descripcion">
+          Capturamos los momentos más importantes de tu evento.
+        </p>
+        <div class="botones-hero">
+          <a href="#trabajos" class="btn-principal">Ver trabajos →</a>
+          <a
+            href="https://wa.me/5215528165818?text=Hola%20Foto%20Gabriel,%20me%20gustar%C3%ADa%20pedir%20informes%20para%20un%20evento"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secundario"
+          >
+            Pedir informes
+          </a>
+        </div>
       </div>
     </section>
 
@@ -35,6 +63,7 @@
     <section id="trabajos" class="seccion-trabajos">
       <div class="encabezado-trabajos">
         <div>
+          <span class="etiqueta-seccion">Explorar portafolio</span>
           <h2>Nuestros Trabajos</h2>
           <p>Selecciona una categoría para ver fotos y clips.</p>
         </div>
@@ -55,6 +84,7 @@
 
     <!-- 4. INFORMES, REDES Y UBICACIONES -->
     <section id="contacto" class="seccion-contacto">
+      <span class="etiqueta-seccion">Contacto directo</span>
       <h2>¿Tienes un evento pronto?</h2>
       <p>
         Pide informes o disponibilidad directamente por WhatsApp, correo electrónico o visita nuestra página de Facebook.
@@ -95,13 +125,14 @@
         </button>
       </div>
 
-      <!-- Nuevo apartado: Encuéntranos en -->
-      <div class="bloque-encuentranos">
+      <!-- Apartado: Encuéntranos en -->
+      <div id="ubicaciones" class="bloque-encuentranos">
+        <p class="cursiva-encuentranos">Visítanos en el estudio</p>
         <h3>Encuéntranos en</h3>
         <div class="lista-ubicaciones">
           <div class="item-ubicacion">
             <div class="texto-ubicacion">
-              <span class="zona-ubicacion">La Renda</span>
+              <span class="zona-ubicacion">Pueblo Nuevo</span>
               <p>C. Francisco Villa, La Renda, Pueblo Nuevo, 54668 Coyotepec, Méx.</p>
             </div>
             <a
@@ -116,7 +147,7 @@
 
           <div class="item-ubicacion">
             <div class="texto-ubicacion">
-              <span class="zona-ubicacion">Av. Hidalgo Norte</span>
+              <span class="zona-ubicacion">Reyes</span>
               <p>Avenida Miguel Hidalgo Nte. Manzana 023, Reyes, 54665 Coyotepec, Méx.</p>
             </div>
             <a
@@ -135,7 +166,7 @@
 
   <!-- 5. PIE DE PÁGINA -->
   <footer>
-    <p>© 2026 Foto Gabriel</p>
+    <p>© 2026 Foto Gabriel — Fotografía y Video</p>
   </footer>
 
   <script src="app.js"></script>
