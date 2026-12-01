@@ -160,4 +160,21 @@ visorModal.addEventListener("click", (e) => {
   if (e.target === visorModal) ocultarVisor();
 });
 
+/* =========================================================
+   5. COPIAR CORREO ELECTRÓNICO AL PORTAPAPELES
+   ========================================================= */
+const btnCopiarCorreo = document.getElementById("btn-copiar-correo");
+
+if (btnCopiarCorreo) {
+  btnCopiarCorreo.addEventListener("click", () => {
+    navigator.clipboard.writeText("gagamo24@hotmail.com").then(() => {
+      const textoOriginal = btnCopiarCorreo.textContent;
+      btnCopiarCorreo.textContent = "¡Correo copiado!";
+      setTimeout(() => {
+        btnCopiarCorreo.textContent = textoOriginal;
+      }, 2000);
+    });
+  });
+}
+
 renderizarGaleria();

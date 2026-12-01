@@ -191,21 +191,6 @@ h1, h2, .logo {
   color: var(--texto-suave);
 }
 
-#btn-abrir-subida {
-  background-color: var(--acento-dorado);
-  color: #ffffff;
-  border: none;
-  padding: 0.75rem 1.4rem;
-  border-radius: 4px;
-  font-size: 0.95rem;
-  cursor: pointer;
-  transition: opacity 0.2s;
-}
-
-#btn-abrir-subida:hover {
-  opacity: 0.9;
-}
-
 /* Fila de pestañas */
 .pestanas {
   display: flex;
@@ -246,7 +231,7 @@ h1, h2, .logo {
 }
 
 /* =========================================================
-   6. CONTACTO DIRECTO Y REDES SOCIALES
+   6. CONTACTO DIRECTO, REDES SOCIALES Y CORREO
    ========================================================= */
 .seccion-contacto {
   text-align: center;
@@ -296,8 +281,29 @@ h1, h2, .logo {
   background-color: #1877f2; /* Azul Facebook */
 }
 
-.btn-instagram {
-  background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); /* Degradado Instagram */
+.btn-correo {
+  background-color: var(--texto-oscuro); /* Tono oscuro elegante para correo */
+}
+
+.fila-copiar-correo {
+  margin-top: 1rem;
+}
+
+.btn-copiar {
+  background-color: transparent;
+  border: 1px solid var(--borde-suave);
+  color: var(--texto-suave);
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-copiar:hover {
+  border-color: var(--texto-oscuro);
+  color: var(--texto-oscuro);
+  background-color: var(--fondo-tarjeta);
 }
 
 /* =========================================================
@@ -364,7 +370,7 @@ footer {
   color: var(--texto-oscuro);
 }
 
-/* Ventanas emergentes (subida y visor) */
+/* Ventanas emergentes (visor) */
 .modal-overlay {
   display: none;
   position: fixed;
@@ -380,26 +386,6 @@ footer {
   display: flex;
 }
 
-.modal-caja {
-  background-color: var(--fondo-tarjeta);
-  width: 100%;
-  max-width: 460px;
-  border-radius: 8px;
-  padding: 1.5rem;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
-}
-
-.modal-encabezado {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1.2rem;
-}
-
-.modal-encabezado h3 {
-  font-size: 1.25rem;
-}
-
 .cerrar-modal {
   background: none;
   border: none;
@@ -410,26 +396,6 @@ footer {
 
 .cerrar-modal:hover {
   color: var(--texto-oscuro);
-}
-
-.formulario-subida {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-}
-
-.formulario-subida label {
-  font-size: 0.9rem;
-  font-weight: 500;
-}
-
-.formulario-subida input,
-.formulario-subida select {
-  padding: 0.65rem 0.75rem;
-  border: 1px solid var(--borde-suave);
-  border-radius: 4px;
-  font-family: inherit;
-  font-size: 0.95rem;
 }
 
 /* Visor en pantalla grande */
@@ -460,4 +426,84 @@ footer {
   color: #ffffff;
   margin-top: 0.75rem;
   font-size: 0.95rem;
+}
+
+/* =========================================================
+   9. APARTADO "ENCUÉNTRANOS EN"
+   ========================================================= */
+.bloque-encuentranos {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--borde-suave);
+  max-width: 820px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.bloque-encuentranos h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: normal;
+  font-size: 1.65rem;
+  color: var(--texto-oscuro);
+  text-align: center;
+  margin-bottom: 1.6rem;
+}
+
+.lista-ubicaciones {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.item-ubicacion {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde-suave);
+  border-left: 4px solid var(--acento-dorado);
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.item-ubicacion:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(28, 25, 23, 0.06);
+}
+
+.zona-ubicacion {
+  display: inline-block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--acento-dorado);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.texto-ubicacion p {
+  margin: 0;
+  color: var(--texto-oscuro);
+  font-size: 0.96rem;
+}
+
+.btn-mapa {
+  text-decoration: none;
+  color: var(--texto-oscuro);
+  border: 1px solid var(--texto-oscuro);
+  padding: 0.55rem 1.1rem;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.btn-mapa:hover {
+  background-color: var(--acento-dorado);
+  border-color: var(--acento-dorado);
+  color: #ffffff;
 }
