@@ -2,8 +2,8 @@
    1. CATÁLOGO DE ÁLBUMES / EVENTOS
    ---------------------------------------------------------
    Cada objeto representa un evento (ej. "Sofía & Mateo")
-   con su foto de portada y todas las fotos/clips de esa
-   sesión organizadas en un mosaico creativo al abrirlo.
+   con su foto o clip de portada y todos los archivos de esa
+   sesión organizados en el mosaico creativo al abrirlo.
    ========================================================= */
 const TRABAJOS_ESTUDIO = [
   {
@@ -29,11 +29,13 @@ const NOMBRES_CATEGORIA = {
   bodas: "Bodas",
   xv: "XV Años",
   bautizos: "Bautizos",
-  presentaciones: "Presentaciones"
+  presentaciones: "Presentaciones",
+  videoclips: "Video Clips"
 };
 
 let categoriaActual = "todos";
 let albumAbierto = null;
+let indiceFotoActual = null;
 
 const pestanas = document.querySelectorAll(".pestana");
 const galeria = document.getElementById("galeria");
@@ -65,9 +67,20 @@ function renderizarGaleria() {
     tarjeta.className = "tarjeta-trabajo tarjeta-album";
     tarjeta.dataset.categoria = album.categoria;
 
-    const imagenPortada = document.createElement("img");
-    imagenPortada.src = album.portada;
-    imagenPortada.alt = album.titulo;
+    let medioPortada;
+    if (album.portada.toLowerCase().endsWith(".mp4")) {
+      medioPortada = document.createElement("video");
+      medioPortada.src = album.portada;
+      medioPortada.muted = true;
+      medioPortada.loop = true;
+      medioPortada.playsInline = true;
+      tarjeta.addEventListener("mouseenter", () => medioPortada.play().catch(() => {}));
+      tarjeta.addEventListener("mouseleave", () => medioPortada.pause());
+    } else {
+      medioPortada = document.createElement("img");
+      medioPortada.src = album.portada;
+      medioPortada.alt = album.titulo;
+    }
 
     const info = document.createElement("div");
     info.className = "info-tarjeta";
@@ -81,7 +94,12 @@ function renderizarGaleria() {
 
     const contador = document.createElement("span");
     contador.className = "contador-fotos";
-    contador.textContent = `${album.medios.length} fotos`;
+    const totalArchivos = album.medios.length;
+    const textoContador =
+      album.categoria === "videoclips"
+        ? `${totalArchivos} ${totalArchivos === 1 ? "clip" : "clips"}`
+        : `${totalArchivos} ${totalArchivos === 1 ? "foto" : "fotos"}`;
+    contador.textContent = textoContador;
 
     filaSuperior.appendChild(etiqueta);
     filaSuperior.appendChild(contador);
@@ -97,7 +115,7 @@ function renderizarGaleria() {
     info.appendChild(titulo);
     info.appendChild(sub);
 
-    tarjeta.appendChild(imagenPortada);
+    tarjeta.appendChild(medioPortada);
     tarjeta.appendChild(info);
 
     tarjeta.addEventListener("click", () => abrirAlbumEditorial(album));
@@ -148,8 +166,6 @@ const visorAlbumTitulo = document.getElementById("visor-album-titulo");
 const visorAlbumSubtitulo = document.getElementById("visor-album-subtitulo");
 const btnVolverMosaico = document.getElementById("btn-volver-mosaico");
 const cerrarVisor = document.getElementById("cerrar-visor");
-
-let indiceFotoActual = null;
 
 function abrirAlbumEditorial(album) {
   albumAbierto = album;
@@ -218,7 +234,7 @@ function abrirFotoIndividual(album, indice) {
   const btnAnterior = document.createElement("button");
   btnAnterior.type = "button";
   btnAnterior.className = "btn-flecha-foto";
-  btnAnterior.setAttribute("aria-label", "Foto anterior");
+  btnAnterior.setAttribute("aria-label", "Anterior");
   btnAnterior.textContent = "←";
   btnAnterior.addEventListener("click", (e) => {
     e.stopPropagation();
@@ -244,7 +260,7 @@ function abrirFotoIndividual(album, indice) {
   const btnSiguiente = document.createElement("button");
   btnSiguiente.type = "button";
   btnSiguiente.className = "btn-flecha-foto";
-  btnSiguiente.setAttribute("aria-label", "Foto siguiente");
+  btnSiguiente.setAttribute("aria-label", "Siguiente");
   btnSiguiente.textContent = "→";
   btnSiguiente.addEventListener("click", (e) => {
     e.stopPropagation();
@@ -325,5 +341,5 @@ if (pantallaEntrada) {
     setTimeout(() => {
       pantallaEntrada.style.display = "none";
     }, 850);
-  }, 1900);
+  }, 2200);
 }
