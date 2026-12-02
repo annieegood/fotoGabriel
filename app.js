@@ -23,67 +23,66 @@ const TRABAJOS_ESTUDIO = [
     ]
   },
 
-  {
+{
     id: 2,
-    titulo: "Mis XV Sofi", // Cambia aquí por los nombres de los novios
+    titulo: "Mis XV Sofi",
     subtitulo: "Huehuetoca · Sesión & Celebración",
-    categoria: "xv", // "bodas" | "xv" | "bautizos" | "presentaciones"
-    portada: "medios/xv/xv1/x1.jpg",
+    categoria: "xv",
+    portada: "medios/xv/xv1/x1.JPG",
     medios: [
-      { tipo: "imagen", ruta: "medios/xv/xv1/x1.jpg", pie: "Sofi" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x2.jpg", pie: "Sesión" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x3.jpg", pie: "Chambelanes" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x4.jpg", pie: "Celebración" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x5.jpg", pie: "Vals" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x6.jpg", pie: "Vals" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x7.jpg", pie: "Vals" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x8.jpg", pie: "Vals" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x9.jpg", pie: "Sofi" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x10.jpg", pie: "Baile" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x11.jpg", pie: "Batucada" },
-      { tipo: "imagen", ruta: "medios/xv/xv1/x12.jpg", pie: "Batucada" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x1.JPG", pie: "Sofi" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x2.JPG", pie: "Sesión" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x3.JPG", pie: "Chambelanes" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x4.JPG", pie: "Celebración" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x5.JPG", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x6.JPG", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x7.JPG", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x8.JPG", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x9.JPG", pie: "Sofi" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x10.JPG", pie: "Baile" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x11.JPG", pie: "Batucada" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x12.JPG", pie: "Batucada" }
     ]
   },
 
   {
     id: 3,
-    titulo: "Mis XV Citalli", // Cambia aquí por los nombres de los novios
+    titulo: "Mis XV Citalli",
     subtitulo: "Coyotepec · Sesión & Celebración",
-    categoria: "xv", // "bodas" | "xv" | "bautizos" | "presentaciones"
-    portada: "medios/xv/xv2/x4.jpg",
+    categoria: "xv",
+    portada: "medios/xv/xv2/x4.JPG",
     medios: [
-      { tipo: "imagen", ruta: "medios/xv/xv2/x1.jpg", pie: "Citalli" },
-      { tipo: "imagen", ruta: "medios/xv/xv2/x2.jpg", pie: "Chambelanes" },
-      { tipo: "imagen", ruta: "medios/xv/xv2/x3.jpg", pie: "Chambelanes" },
-      { tipo: "imagen", ruta: "medios/xv/xv2/x4.jpg", pie: "Citalli" },
-      { tipo: "imagen", ruta: "medios/xv/xv2/x5.jpg", pie: "Vals" },
-      { tipo: "imagen", ruta: "medios/xv/xv2/x6.jpg", pie: "Baile" },
-      { tipo: "imagen", ruta: "medios/xv/xv2/x7.jpg", pie: "Pastel" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x1.JPG", pie: "Citalli" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x2.JPG", pie: "Chambelanes" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x3.JPG", pie: "Chambelanes" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x4.JPG", pie: "Citalli" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x5.JPG", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x6.JPG", pie: "Baile" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x7.JPG", pie: "Pastel" }
     ]
   },
 
   {
     id: 4,
-    titulo: "Daniela & Lany", // Cambia aquí por los nombres de los novios
+    titulo: "Daniela & Lany",
     subtitulo: "Coyotepec · Sesión & Celebración",
-    categoria: "bodas", // "bodas" | "xv" | "bautizos" | "presentaciones"
-    portada: "medios/bodas/boda2/b8.jpg",
+    categoria: "bodas",
+    portada: "medios/bodas/boda2/b8.JPG",
     medios: [
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b1.jpg", pie: "Detalles" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b2.jpg", pie: "Detalles" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b3.jpg", pie: "Detalles" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b4.jpg", pie: "Iglesia" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b5.jpg", pie: "Ceremonia" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b6.jpg", pie: "Ceremonia" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b7.jpg", pie: "Sesión" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b8.jpg", pie: "Sesión" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b9.jpg", pie: "Sesión" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b10.jpg", pie: "Vals" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b11.jpg", pie: "Pastel" },
-      { tipo: "imagen", ruta: "medios/bodas/boda2/b12.jpg", pie: "Celebración" }
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b1.JPG", pie: "Detalles" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b2.JPG", pie: "Detalles" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b3.JPG", pie: "Detalles" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b4.JPG", pie: "Iglesia" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b5.JPG", pie: "Ceremonia" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b6.JPG", pie: "Ceremonia" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b7.JPG", pie: "Sesión" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b8.JPG", pie: "Sesión" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b9.JPG", pie: "Sesión" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b10.JPG", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b11.JPG", pie: "Pastel" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b12.JPG", pie: "Celebración" }
     ]
-  },
-
+  }
 ];
 
 const NOMBRES_CATEGORIA = {
