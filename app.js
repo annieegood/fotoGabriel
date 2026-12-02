@@ -15,13 +15,75 @@ const TRABAJOS_ESTUDIO = [
     medios: [
       { tipo: "imagen", ruta: "medios/bodas/boda1/b1.jpg", pie: "Ceremonia" },
       { tipo: "imagen", ruta: "medios/bodas/boda1/b2.jpg", pie: "Detalles" },
-      { tipo: "imagen", ruta: "medios/bodas/boda1/b3.jpg", pie: "Sesión en exterior" },
+      { tipo: "imagen", ruta: "medios/bodas/boda1/b3.jpg", pie: "Sesión" },
       { tipo: "imagen", ruta: "medios/bodas/boda1/b4.jpg", pie: "Retrato" },
-      { tipo: "imagen", ruta: "medios/bodas/boda1/b5.jpg", pie: "Sesión en exterior" },
+      { tipo: "imagen", ruta: "medios/bodas/boda1/b5.jpg", pie: "Sesión" },
       { tipo: "imagen", ruta: "medios/bodas/boda1/b6.jpg", pie: "Celebración" },
       { tipo: "imagen", ruta: "medios/bodas/boda1/b7.jpg", pie: "Cierre" }
     ]
-  }
+  },
+
+  {
+    id: 2,
+    titulo: "Mis XV Sofi", // Cambia aquí por los nombres de los novios
+    subtitulo: "Huehuetoca · Sesión & Celebración",
+    categoria: "xv", // "bodas" | "xv" | "bautizos" | "presentaciones"
+    portada: "medios/xv/xv1/x1.jpg",
+    medios: [
+      { tipo: "imagen", ruta: "medios/xv/xv1/x1.jpg", pie: "Sofi" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x2.jpg", pie: "Sesión" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x3.jpg", pie: "Chambelanes" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x4.jpg", pie: "Celebración" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x5.jpg", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x6.jpg", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x7.jpg", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x8.jpg", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x9.jpg", pie: "Sofi" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x10.jpg", pie: "Baile" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x11.jpg", pie: "Batucada" },
+      { tipo: "imagen", ruta: "medios/xv/xv1/x12.jpg", pie: "Batucada" },
+    ]
+  },
+
+  {
+    id: 3,
+    titulo: "Mis XV Citalli", // Cambia aquí por los nombres de los novios
+    subtitulo: "Coyotepec · Sesión & Celebración",
+    categoria: "xv", // "bodas" | "xv" | "bautizos" | "presentaciones"
+    portada: "medios/xv/xv2/x4.jpg",
+    medios: [
+      { tipo: "imagen", ruta: "medios/xv/xv2/x1.jpg", pie: "Citalli" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x2.jpg", pie: "Chambelanes" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x3.jpg", pie: "Chambelanes" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x4.jpg", pie: "Citalli" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x5.jpg", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x6.jpg", pie: "Baile" },
+      { tipo: "imagen", ruta: "medios/xv/xv2/x7.jpg", pie: "Pastel" },
+    ]
+  },
+
+  {
+    id: 4,
+    titulo: "Daniela & Lany", // Cambia aquí por los nombres de los novios
+    subtitulo: "Coyotepec · Sesión & Celebración",
+    categoria: "bodas", // "bodas" | "xv" | "bautizos" | "presentaciones"
+    portada: "medios/bodas/boda2/b8.jpg",
+    medios: [
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b1.jpg", pie: "Detalles" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b2.jpg", pie: "Detalles" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b3.jpg", pie: "Detalles" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b4.jpg", pie: "Iglesia" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b5.jpg", pie: "Ceremonia" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b6.jpg", pie: "Ceremonia" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b7.jpg", pie: "Sesión" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b8.jpg", pie: "Sesión" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b9.jpg", pie: "Sesión" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b10.jpg", pie: "Vals" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b11.jpg", pie: "Pastel" },
+      { tipo: "imagen", ruta: "medios/bodas/boda2/b12.jpg", pie: "Celebración" }
+    ]
+  },
+
 ];
 
 const NOMBRES_CATEGORIA = {
